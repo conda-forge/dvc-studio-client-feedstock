@@ -1,13 +1,13 @@
 {% set name = "dvc-studio-client" %}
-{% set version = "0.23.0" %}
+{% set version = "0.24.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: cd5582fcf9dc281a00cceb56b6dd6d7503052b0661285dac3315bbb5d3add240
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: b8dd58ec050bbc061e252160559304ceb044158409739c315fa80de78d242f7a
 
 build:
   noarch: python
